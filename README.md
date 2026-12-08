@@ -38,3 +38,7 @@ The dataset allows analysts to measure daily returns, moving averages, annualize
 - Domain: Quantitative Finance and Portfolio Risk
 
 This dataset is ideal for learners exploring financial analytics as well as practitioners demonstrating quantitative risk-return comparison in Python.
+
+## Live App
+
+[Stock Market Risk (Streamlit)](https://stockmarketrisk-oqjcxqvegpytj2m9t9we6x.streamlit.app)
